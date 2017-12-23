@@ -13,4 +13,4 @@ var div = one.nextElementSibling || one.nextSibling;
 div.style.backgroundColor = "red";
 ```
 
-** 必须先写正常浏览器(Element),后写ie678 **
+**必须先写正常浏览器(Element),后写ie678**
