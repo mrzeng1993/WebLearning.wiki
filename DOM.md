@@ -16,4 +16,23 @@ var one.firstElementChild || one.firstChild;
 
 **必须先写正常浏览器(Element),后写ie678**
 
-## 
+## 节点操作
+###  创建节点
+` var div = document.creatElement(“li”); `意思就是生成一个新的li标签;
+###  插入节点
+1. appendChild(); 添加孩子,放到盒子的 最后面。
+2. insertBefore(插入的节点，参照节点)
+```
+demo.insertBefore(test,childrens[0]);
+放到了第一个孩子的前面  
+  如果第二个参数  为 null  则 默认这新生成的盒子放到最后面。
+demo.insertBefore(test,null);
+```
+### 移除节点
+removeChild()    孩子节点
+```
+var da = document.getElementById("xiongda");
+demo.removeChild(da);
+```
+### 克隆节点
+cloneNode();复制节点.括号里面可以跟参数如果里面是` true `,就是深层复制，除了复制本盒子，还复制子节点；如果为 `false` ,就是浅层复制，只复制本节点，不复制子节点。
