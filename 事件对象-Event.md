@@ -30,7 +30,10 @@ var event = event || window.event;
 | onfocus    |   获得焦点，表示文本框等获得鼠标光标 |  
 | onblur     |   失去焦点，表示文本框等失去鼠标光标 | 
 | onmouseover | 鼠标悬停，即鼠标停留在图片等的上方 |  
+| onmousemove | 鼠标每移动一像素，即鼠标在图片等的上方移动 | 
 | onmouseout  |   鼠标移出，即离开图片等所在的区域 |  
+| onmouseup | 当鼠标弹起 | 
+| onmousedown | 当鼠标按下的时候 | 
 | onload     |   网页文档加载事件 | 
 | onunload   | 关闭网页时  |  
 | onsubmit   |  表单提交事件 |
