@@ -7,7 +7,7 @@ var event = event || window.event;
 
 ## event 常见属性
 | 属性      |    作用 | 
-| :-------- |  :--: |
+| :-------- |  :---- |
 | data  | 返回拖拽对象的URL字符串（dragDrop） |  
 | width     |   该窗口或框架的高度 |  
 | height     |    该窗口或框架的高度 | 
@@ -22,7 +22,7 @@ var event = event || window.event;
 
 ## 事件
 | 事件名      |  说明   | 
-| :--------: |  :----- |
+| :-------- |  :----- |
 | onclick    | 鼠标单击 |  
 | ondblclick  |   鼠标双击 |  
 | onkeyup    |    按下并释放键盘上的一个键时触发  | 
