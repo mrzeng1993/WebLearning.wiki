@@ -17,6 +17,10 @@ var one.firstElementChild || one.firstChild;
 **必须先写正常浏览器(Element),后写ie678**
 
 ## 节点操作
+### 访问节点
+  `getElementById()`   id 访问节点
+  `getElementsByTagName()`    标签访问节点
+  `getElementsByClassName()`   类名    有兼容性问题
 ###  创建节点
 ` var div = document.creatElement(“li”); `意思就是生成一个新的li标签;
 ###  插入节点
@@ -36,3 +40,14 @@ demo.removeChild(da);
 ```
 ### 克隆节点
 cloneNode();复制节点.括号里面可以跟参数如果里面是` true `,就是深层复制，除了复制本盒子，还复制子节点；如果为 `false` ,就是浅层复制，只复制本节点，不复制子节点。
+
+## 设置节点属性
+1. 获取节点属性
+getAttribute(属性) ，获取属性。通过这个方法，可以得到某些元素的某些属性。
+`alert(demo.getAttribute("title"));`
+2. 设置节点属性
+setAttribute(“属性”,”值”);比如说，我们想要把一个类名改为demo.
+`div.setAttribute(“class”,”demo”);`
+3. 删除某个属性
+removeAttribute(“属性”); 
+`demo.removeAttribute(“title”)` 
