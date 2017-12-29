@@ -51,3 +51,11 @@ setAttribute(“属性”,”值”);比如说，我们想要把一个类名改�
 3. 删除某个属性
 removeAttribute(“属性”); 
 `demo.removeAttribute(“title”)` 
+
+## Html基本结构访问方法
+文档是 document
+  html   body   head    
+  document.head     
+  document.body 
+  document.title  
+  没有 document.html  取而代之的是  document.documentElement;
