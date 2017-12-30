@@ -49,3 +49,5 @@ split() 方法用于把一个字符串分割成字符串数组.
 join   <=>   split 
 ```
 
+## W3Cschool 参考
+[JavaScript Array 对象](http://www.w3school.com.cn/jsref/jsref_obj_array.asp)
