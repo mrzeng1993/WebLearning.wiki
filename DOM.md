@@ -59,3 +59,8 @@ removeAttribute(“属性”);
   document.body 
   document.title  
   没有 document.html  取而代之的是  document.documentElement;
+
+
+
+## W3cschool 参考
+[HTML DOM Element 对象](http://www.w3school.com.cn/jsref/dom_obj_all.asp)
