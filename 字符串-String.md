@@ -90,3 +90,9 @@ var url =  “http://www.itast.cn?name=cz”
 所以我们要实现编码，然后再传到后台。
 1. encodeURIComponent() 函数可把字符串作为 URI 组件进行编码
 2. decodeURIComponent() 函数可把字符串作为 URI 组件进行解码
+
+
+
+## 参考
+[MDN String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String#Escape_notation)
+[W3Cschool JavaScript String 对象](http://www.w3school.com.cn/jsref/jsref_obj_string.asp)
